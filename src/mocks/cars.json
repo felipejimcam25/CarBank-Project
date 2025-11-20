@@ -1,0 +1,164 @@
+{
+    "cars": [
+            {
+                "id": 1,
+                "price": 28000,
+                "brand": "Toyota",
+                "model": "Corolla",
+                "year": 2023,
+                "name": "Toyota Corolla LE",
+                "image": "https://images.dealer.com/ddc/vehicles/2023/Toyota/Corolla/Sedan/perspective/front-left/2023_24.png",
+                "specs": {
+                    "engine": "2.0L I4",
+                    "fuel": "Gasoline",
+                    "horsepower": 169,
+                    "transmission": "CVT Automatic",
+                    "drivetrain": "FWD"
+                }
+            },
+            {
+                "id": 2,
+            "price": 35000,
+            "brand": "Toyota",
+            "model": "RAV4",
+            "year": 2024,
+            "name": "Toyota RAV4 XLE",
+            "image": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_auto/v1/svp/dep/21toyotarav4xleawdsu5t/toyota_21rav4xleaw3dssu5t_angularfront_midnightblackmetallic",
+            "specs": {
+                "engine": "2.5L I4",
+                "fuel": "Gasoline",
+                "horsepower": 203,
+                "transmission": "Automatic",
+                "drivetrain": "AWD"
+            }
+        },
+        {
+            "id": 3,
+            "price": 45000,
+            "brand": "Honda",
+            "model": "Accord",
+            "year": 2023,
+            "name": "Honda Accord Touring",
+            "image": "https://d17bz1pzd8xcfj.cloudfront.net/wp-content/uploads/2024/03/07113017/Front-side-view-of-Accord-Hybrid-Touring.png",
+            "specs": {
+                "engine": "2.0L Turbo",
+                "fuel": "Gasoline",
+                "horsepower": 252,
+                "transmission": "Automatic",
+                "drivetrain": "FWD"
+            }
+        },
+        {
+            "id": 4,
+            "price": 32000,
+            "brand": "Honda",
+            "model": "Civic",
+            "year": 2024,
+            "name": "Honda Civic Sport",
+            "image": "https://vehicle-images.dealerinspire.com/stock-images/chrome/6027612b9cfab3538a07efdb24aeb0c3.png",
+            "specs": {
+                "engine": "2.0L I4",
+                "fuel": "Gasoline",
+                "horsepower": 158,
+                "transmission": "CVT",
+                "drivetrain": "FWD"
+            }
+        },
+        {
+            "id": 5,
+            "price": 60000,
+            "brand": "Ford",
+            "model": "Mustang",
+            "year": 2024,
+            "name": "Ford Mustang GT",
+            "image": "https://platform.cstatic-images.com/in/v2/stock_photos/ed2c7023-4a9b-4a29-ab5e-45ca6db4de88/a4f65827-9eac-442b-b3af-74c2a5f3eda5.png",
+            "specs": {
+                "engine": "5.0L V8",
+                "fuel": "Gasoline",
+                "horsepower": 480,
+                "transmission": "Manual",
+                "drivetrain": "RWD"
+            }
+        },
+        {
+            "id": 6,
+            "price": 90000,
+            "brand": "BMW",
+            "model": "X5",
+            "year": 2024,
+            "name": "BMW X5 xDrive40i",
+            "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/52749/2024-BMW-X5-front_52749_032_2400x1800_A96_nologo.png",
+            "specs": {
+                "engine": "3.0L Turbo I6",
+                "fuel": "Gasoline",
+                "horsepower": 375,
+                "transmission": "Automatic",
+                "drivetrain": "AWD"
+            }
+        },
+        {
+            "id": 7,
+            "price": 75000,
+            "brand": "BMW",
+            "model": "M340i",
+            "year": 2023,
+            "name": "BMW M340i",
+            "image": "https://images.dealer.com/ddc/vehicles/2023/BMW/M340/Sedan/perspective/front-left/2023_76.png",
+            "specs": {
+                "engine": "3.0L Turbo I6",
+                "fuel": "Gasoline",
+                "horsepower": 382,
+                "transmission": "Automatic",
+                "drivetrain": "RWD"
+            }
+        },
+        {
+            "id": 8,
+            "price": 40000,
+            "brand": "Hyundai",
+            "model": "Tucson",
+            "year": 2024,
+            "name": "Hyundai Tucson Limited",
+            "image": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_600/v1/svp/dep/24hyundaitucsonlimited/hyundai_24tucsonlimited_angularfront_curatedsilvermetallic",
+            "specs": {
+                "engine": "2.5L I4",
+                "fuel": "Gasoline",
+                "horsepower": 187,
+                "transmission": "Automatic",
+                "drivetrain": "FWD"
+            }
+        },
+        {
+            "id": 9,
+            "price": 55000,
+            "brand": "Tesla",
+            "model": "Model Y",
+            "year": 2023,
+            "name": "Tesla Model Y RWD",
+            "image": "https://assets.zappyride.com/img/vehicles/chromestyle/434045/style-set-1280/2023TSC030001_1280_01.png",
+            "specs": {
+                "engine": "Single Motor",
+                "fuel": "Electric",
+                "horsepower": 299,
+                "range_km": 455,
+                "drivetrain": "RWD"
+            }
+        },
+        {
+            "id": 10,
+            "price": 150000,
+            "brand": "Porsche",
+            "model": "911 Carrera",
+            "year": 2024,
+            "name": "Porsche 911 Carrera",
+            "image": "https://di-uploads-pod4.dealerinspire.com/porschelongbeach/uploads/2023/03/911carrera4GTS.png",
+            "specs": {
+                "engine": "3.0L Twin-Turbo F6",
+                "fuel": "Gasoline",
+                "horsepower": 379,
+                "transmission": "PDK",
+                "drivetrain": "RWD"
+            }
+        }
+    ]
+}
